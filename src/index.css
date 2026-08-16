@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #000000;
+  --color-primary-card: #0A0A0A;
+  --color-gold: #D4AF37;
+  --color-gold-light: #E5C158;
+  --color-gold-bright: #FFD700;
+}
